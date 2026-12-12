@@ -1,0 +1,3 @@
+[submodule "foobard"]
+	path = foobard
+	url = https://github.com/enshiromashiro/foobard
