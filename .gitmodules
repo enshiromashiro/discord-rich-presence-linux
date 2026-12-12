@@ -1,3 +1,6 @@
 [submodule "foobard"]
 	path = foobard
 	url = https://github.com/enshiromashiro/foobard
+[submodule "discordrp-mpris"]
+	path = discordrp-mpris
+	url = https://github.com/enshiromashiro/discordrp-mpris
